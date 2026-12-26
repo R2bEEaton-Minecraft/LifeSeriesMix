@@ -1,0 +1,31 @@
+{
+	"required": false,
+	"package": "cc.spea.lifeseriesmix.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"plugin": "cc.spea.lifeseriesmix.hook.MixPlugin",
+	"mixins": [
+		"BoogeymanManagerMixin",
+		"EntityMixin",
+		"LifeSeriesMixin",
+		"LimitedLifeMixin",
+		"LivesManagerMixin",
+		"MobAccessor",
+		"NetworkMixin",
+		"NiceLifeTriviaManagerMixin",
+		"PacketMixin",
+		"PastLifeMixin",
+		"PlayerActionMixin",
+		"SeasonChangerMixin",
+		"SecretLifeMixin",
+		"SecretSocietyMixin",
+		"SeasonsMixin",
+		"TriviaBotServerDataMixin",
+		"TriviaWildcardMixin",
+		"hook.LifeSeriesHook",
+		"hook.MinecraftHook",
+		"hook.WaypointHook"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}
